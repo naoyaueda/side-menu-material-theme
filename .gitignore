@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# IDE/Editor
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+
+# WordPress specific
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/backup-db/
+*.log
+debug.log
+wp-config.php
+.htaccess
